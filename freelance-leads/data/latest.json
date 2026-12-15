@@ -1,43 +1,108 @@
 {
-  "generated_at": "2026-12-07T19:08:58.876143-08:00",
-  "run_date": "2026-12-07",
+  "generated_at": "2026-12-15T02:58:01.930122-08:00",
+  "run_date": "2026-12-15",
   "sources": [
     "hn",
     "funding"
   ],
-  "count": 20,
+  "count": 33,
   "items": [
     {
-      "title": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office f",
-      "url": "https://news.ycombinator.com/item?id=50802916",
+      "title": "APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, p",
+      "url": "https://news.ycombinator.com/item?id=50862074",
       "source": "hn",
-      "company_or_poster": "kflitman",
-      "published_at": "2026-12-08T00:58:08+00:00",
-      "snippet": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and auditab",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-07-001",
-      "contact": "",
-      "found_date": "2026-12-07",
-      "status": "new"
-    },
-    {
-      "title": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, P",
-      "url": "https://news.ycombinator.com/item?id=50802703",
-      "source": "hn",
-      "company_or_poster": "directorcoder",
-      "published_at": "2026-12-08T00:32:40+00:00",
-      "snippet": "Coders Collective [doc.] - Remote (US/EU) - Contract We match vetted senior coders with teams that need to ship: Python, TypeScript/React, PHP, Go, DevOps, AI automation. Direct contact, no KYC, 72h replacement, 30-day guarantee. For clients: https://directorofcoders.business For coders: https://t.me/directorcoder REMOTE",
+      "company_or_poster": "chiragdeshpande",
+      "published_at": "2026-12-12T02:45:56+00:00",
+      "snippet": "APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, and ",
       "categories": [
         "ai-infra",
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-002",
+      "id": "pipe-2026-12-15-001",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional",
+      "url": "https://news.ycombinator.com/item?id=50838670",
+      "source": "hn",
+      "company_or_poster": "altfunding_hiri",
+      "published_at": "2026-12-10T14:28:05+00:00",
+      "snippet": "Alternative Funding Group (AFG) | Applied AI Engineer | Fort Lauderdale, FL (hybrid or onsite preferred) | REMOTE considered for exceptional candidates with 4+ hours of US Eastern overlap | Full-time | $120k-$160k base (US) plus milestone bonuses | AFG is a merchant cash advance lender, and we want one person to build the AI that runs our underwriting, internal agents, and CRM integrations. You build by directing AI tools (Claude Code, Cursor, Codex, MCP, agent frameworks) and you own the result in production: underwriting automation that reads applications and bank statements, agents with gua",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-002",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | ",
+      "url": "https://news.ycombinator.com/item?id=50841946",
+      "source": "hn",
+      "company_or_poster": "janik_sauerbier",
+      "published_at": "2026-12-10T18:20:19+00:00",
+      "snippet": "Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE (US or anywhere) | Full-time and part-time | $76k-98k / $22-27/h / $38-54/h Taskdesk is an open-source (MIT) app that runs software agents on your own server from start to finish, with web, desktop and phone apps so people stay in control: https://github.com/taskdeskdev/taskdesk Stack: TypeScript, Node.js, React, Electron, Swift, Kotlin, Linux. Small team, quick decisions, all work in public. Employees, not contractors: wherever you live you get a local employment contract w",
+      "categories": [
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-003",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next",
+      "url": "https://news.ycombinator.com/item?id=50835252",
+      "source": "hn",
+      "company_or_poster": "paulcollins484",
+      "published_at": "2026-12-10T08:26:22+00:00",
+      "snippet": "Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry Résumé/CV: on request (email below) Email: paulcollins484 [at] gmail [dot] com GitHub: github.com/PCollinx Mobile & frontend engineer, open to full-time, part-time or contract. - Lead mobile at eCampusMart: React Native/Expo marketplace with Paystack wallet + withdrawals, real-time Socket.IO chat, push notifications. iOS + Android, in beta v",
+      "categories": [
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-004",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), Type",
+      "url": "https://news.ycombinator.com/item?id=50833268",
+      "source": "hn",
+      "company_or_poster": "userBhuvi",
+      "published_at": "2026-12-10T03:51:07+00:00",
+      "snippet": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 min ",
+      "categories": [
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-005",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Pytho",
+      "url": "https://news.ycombinator.com/item?id=50828528",
+      "source": "hn",
+      "company_or_poster": "skadoodle69",
+      "published_at": "2026-12-09T20:43:57+00:00",
+      "snippet": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Python, Data & Web Engineering: Production Python, ETL/scraping, statistical & time-series/changepoint modeling, TypeScript/React/Next.js, Fastify/REST APIs, Turso/SQL, Stripe, GitHub Actions CI/CD. Built & shipped naturespen.com (15 deterministic DACH localization/compliance checkers + open-source npm CLIs & GitHub Actions) and flipeye.de (DACH resale pricing/comps intelligence platform with live eBay API & vision pipelines). - Localization, MTPE & DACH QA (DE",
+      "categories": [
+        "ai-infra",
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-006",
+      "contact": "",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -51,9 +116,26 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-003",
+      "id": "pipe-2026-12-15-007",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOT",
+      "url": "https://news.ycombinator.com/item?id=50807781",
+      "source": "hn",
+      "company_or_poster": "Jchevalier",
+      "published_at": "2026-12-08T13:12:30+00:00",
+      "snippet": "Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and fr",
+      "categories": [
+        "ai-infra",
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-008",
+      "contact": "",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -68,41 +150,42 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-004",
+      "id": "pipe-2026-12-15-009",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software ",
-      "url": "https://news.ycombinator.com/item?id=50779278",
+      "title": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Applicati",
+      "url": "https://news.ycombinator.com/item?id=50858341",
       "source": "hn",
-      "company_or_poster": "alexanderfarr",
-      "published_at": "2026-12-05T23:48:37+00:00",
-      "snippet": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.com/",
+      "company_or_poster": "eddyvalverd",
+      "published_at": "2026-12-11T19:55:50+00:00",
+      "snippet": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS platfor",
       "categories": [
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-005",
+      "id": "pipe-2026-12-15-010",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 ",
-      "url": "https://news.ycombinator.com/item?id=50779805",
+      "title": "Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: React, Next.js, Vue.js, Nuxt.js, TypeScript, Node.js (Express),",
+      "url": "https://news.ycombinator.com/item?id=50856553",
       "source": "hn",
-      "company_or_poster": "AkademeiaTech",
-      "published_at": "2026-12-06T01:09:06+00:00",
-      "snippet": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).",
+      "company_or_poster": "mustafadalga",
+      "published_at": "2026-12-11T17:53:23+00:00",
+      "snippet": "Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: React, Next.js, Vue.js, Nuxt.js, TypeScript, Node.js (Express), Tailwind CSS, SCSS, Redux, Zustand, Vitest, CI/CD Résumé/CV: https://mustafadalga.github.io | https://www.linkedin.com/in/mustafadalga/ Email: mustafadalgaa [at] gmail [dot] com Frontend engineer with 8+ years of experience working with React/Next.js, Vue/Nuxt.js, and TypeScript (plus basic Node.js/Express). Currently working on UI and API integrations in an iGaming/Web3 product team. Mostly focused on fixing slow or messy frontends, upgrading legacy code",
       "categories": [
+        "ai-infra",
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-006",
+      "id": "pipe-2026-12-15-011",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -117,26 +200,25 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-007",
+      "id": "pipe-2026-12-15-012",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historica",
-      "url": "https://news.ycombinator.com/item?id=50761026",
+      "title": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office f",
+      "url": "https://news.ycombinator.com/item?id=50802916",
       "source": "hn",
-      "company_or_poster": "rachelcarpenter",
-      "published_at": "2026-12-04T14:11:56+00:00",
-      "snippet": "Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume financia",
+      "company_or_poster": "kflitman",
+      "published_at": "2026-12-08T00:58:08+00:00",
+      "snippet": "AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office We are a lean, high-trust private family office focused on operational excellence and practical problem-solving. This role offers autonomy, close collaboration with decision-makers, and the chance to improve how the organization works. The Role Hands-on engineer to build secure, reliable AI tools that streamline finance and operations. You’ll work with Finance, Accounts Payable, Vendor Management, Operations, and Security to automate document-heavy processes with a focus on accuracy, privacy, and auditab",
       "categories": [
-        "ai-infra",
-        "web-dev"
+        "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-008",
+      "id": "pipe-2026-12-15-013",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -151,9 +233,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-009",
+      "id": "pipe-2026-12-15-014",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -167,9 +249,41 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-010",
+      "id": "pipe-2026-12-15-015",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software ",
+      "url": "https://news.ycombinator.com/item?id=50779278",
+      "source": "hn",
+      "company_or_poster": "alexanderfarr",
+      "published_at": "2026-12-05T23:48:37+00:00",
+      "snippet": "Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr) We're helping Sovrano AI find experienced software engineers for a paid project evaluating frontier AI coding agents. Engagement - Independent contractor / freelance - Fully remote in 16 eligible countries - At least 10 hours per week - Up to $100 USD/hour, depending on experience - Flexible schedule, no shifts or on-call There is a coding assessment before joining (completed independently, without AI assistance). The selection and onboarding process takes several weeks. Apply here: https://clera-labs.com/",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-016",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 ",
+      "url": "https://news.ycombinator.com/item?id=50779805",
+      "source": "hn",
+      "company_or_poster": "AkademeiaTech",
+      "published_at": "2026-12-06T01:09:06+00:00",
+      "snippet": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiatech.com (Careers).",
+      "categories": [
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-017",
+      "contact": "",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -184,25 +298,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-011",
+      "id": "pipe-2026-12-15-018",
       "contact": "",
-      "found_date": "2026-12-07",
-      "status": "new"
-    },
-    {
-      "title": "Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099) Commiss",
-      "url": "https://news.ycombinator.com/item?id=50748941",
-      "source": "hn",
-      "company_or_poster": "topcalls_ai",
-      "published_at": "2026-12-03T17:09:39+00:00",
-      "snippet": "Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099) Commission only. You are an independent contractor (1099 for US reps). No base, no draw, no fees to you. 10% of the cash Topcalls collects from every customer you bring, for that customer's first 12 months. Paid monthly by the 15th for the month before, after the cash has arrived. Refunds and chargebacks come off the next payout. Example: a customer who spends $1,000 a month pays you $100 a month, $1,200 in the first year. Topcalls is software that makes and answ",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-07-012",
-      "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -216,25 +314,58 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-013",
+      "id": "pipe-2026-12-15-019",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k)",
+      "title": "Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership o",
+      "url": "https://news.ycombinator.com/item?id=50824515",
+      "source": "hn",
+      "company_or_poster": "yousefelkon",
+      "published_at": "2026-12-09T16:18:55+00:00",
+      "snippet": "Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions, u",
+      "categories": [
+        "ai-infra",
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-020",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "*No longer accepting new applications* Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or ",
       "url": "https://news.ycombinator.com/item?id=50740373",
       "source": "hn",
       "company_or_poster": "alexmandel81490",
       "published_at": "2026-12-03T03:31:04+00:00",
-      "snippet": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to production, live in or around LA and have US wor",
+      "snippet": "*No longer accepting new applications* Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to productio",
       "categories": [
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-014",
+      "id": "pipe-2026-12-15-021",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099) Commiss",
+      "url": "https://news.ycombinator.com/item?id=50748941",
+      "source": "hn",
+      "company_or_poster": "topcalls_ai",
+      "published_at": "2026-12-03T17:09:39+00:00",
+      "snippet": "Topcalls ( https://www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099) Commission only. You are an independent contractor (1099 for US reps). No base, no draw, no fees to you. 10% of the cash Topcalls collects from every customer you bring, for that customer's first 12 months. Paid monthly by the 15th for the month before, after the cash has arrived. Refunds and chargebacks come off the next payout. Example: a customer who spends $1,000 a month pays you $100 a month, $1,200 in the first year. Topcalls is software that makes and answ",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-15-022",
+      "contact": "",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
@@ -249,89 +380,169 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-07-015",
+      "id": "pipe-2026-12-15-023",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "funding",
       "company_or_poster": "",
-      "published_at": "2026-12-03T23:49:46+00:00",
-      "snippet": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "snippet": "Perplexity's pivot to enterprise AI is working.",
       "categories": [
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-07-016",
+      "id": "pipe-2026-12-15-024",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
       "source": "funding",
       "company_or_poster": "",
-      "published_at": "2026-12-03T01:44:59+00:00",
-      "snippet": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       "categories": [
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-07-017",
+      "id": "pipe-2026-12-15-025",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
       "source": "funding",
       "company_or_poster": "",
-      "published_at": "2026-12-01T19:38:52+00:00",
-      "snippet": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "published_at": "2026-12-10T21:09:57+00:00",
+      "snippet": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
       "categories": [
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-07-018",
+      "id": "pipe-2026-12-15-026",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
       "source": "funding",
       "company_or_poster": "",
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "snippet": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "published_at": "2026-12-10T15:20:13+00:00",
+      "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
       "categories": [
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-07-019",
+      "id": "pipe-2026-12-15-027",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
       "status": "new"
     },
     {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       "source": "funding",
       "company_or_poster": "",
-      "published_at": "2026-12-01T08:30:00+00:00",
-      "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "published_at": "2026-12-09T19:11:23+00:00",
+      "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
       "categories": [
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-07-020",
+      "id": "pipe-2026-12-15-028",
       "contact": "",
-      "found_date": "2026-12-07",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "funding",
+      "company_or_poster": "",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "snippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "funding-news",
+      "id": "pipe-2026-12-15-029",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "funding",
+      "company_or_poster": "",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "funding-news",
+      "id": "pipe-2026-12-15-030",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "funding",
+      "company_or_poster": "",
+      "published_at": "2026-12-08T22:54:27+00:00",
+      "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "funding-news",
+      "id": "pipe-2026-12-15-031",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "funding",
+      "company_or_poster": "",
+      "published_at": "2026-12-08T16:41:00+00:00",
+      "snippet": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "funding-news",
+      "id": "pipe-2026-12-15-032",
+      "contact": "",
+      "found_date": "2026-12-15",
+      "status": "new"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "funding",
+      "company_or_poster": "",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "snippet": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "funding-news",
+      "id": "pipe-2026-12-15-033",
+      "contact": "",
+      "found_date": "2026-12-15",
       "status": "new"
     }
   ]
