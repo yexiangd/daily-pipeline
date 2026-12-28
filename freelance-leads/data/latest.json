@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T13:49:16.850151-08:00",
-  "run_date": "2026-12-21",
+  "generated_at": "2026-12-28T15:29:33.813433-08:00",
+  "run_date": "2026-12-28",
   "sources": [
     "hn",
     "funding"
   ],
-  "count": 28,
+  "count": 22,
   "items": [
     {
       "title": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in",
@@ -19,9 +19,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-001",
+      "id": "pipe-2026-12-28-001",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -35,9 +35,9 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-002",
+      "id": "pipe-2026-12-28-002",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -52,9 +52,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-003",
+      "id": "pipe-2026-12-28-003",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -68,9 +68,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-004",
+      "id": "pipe-2026-12-28-004",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -84,42 +84,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-005",
+      "id": "pipe-2026-12-28-005",
       "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), Type",
-      "url": "https://news.ycombinator.com/item?id=50833268",
-      "source": "hn",
-      "company_or_poster": "userBhuvi",
-      "published_at": "2026-12-10T03:51:07+00:00",
-      "snippet": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 min ",
-      "categories": [
-        "web-dev"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-21-006",
-      "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Pytho",
-      "url": "https://news.ycombinator.com/item?id=50828528",
-      "source": "hn",
-      "company_or_poster": "skadoodle69",
-      "published_at": "2026-12-09T20:43:57+00:00",
-      "snippet": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Python, Data & Web Engineering: Production Python, ETL/scraping, statistical & time-series/changepoint modeling, TypeScript/React/Next.js, Fastify/REST APIs, Turso/SQL, Stripe, GitHub Actions CI/CD. Built & shipped naturespen.com (15 deterministic DACH localization/compliance checkers + open-source npm CLIs & GitHub Actions) and flipeye.de (DACH resale pricing/comps intelligence platform with live eBay API & vision pipelines). - Localization, MTPE & DACH QA (DE",
-      "categories": [
-        "ai-infra",
-        "web-dev"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-21-007",
-      "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -133,9 +100,25 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-008",
+      "id": "pipe-2026-12-28-006",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "title": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), Type",
+      "url": "https://news.ycombinator.com/item?id=50833268",
+      "source": "hn",
+      "company_or_poster": "userBhuvi",
+      "published_at": "2026-12-10T03:51:07+00:00",
+      "snippet": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 min ",
+      "categories": [
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-28-007",
+      "contact": "",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -150,9 +133,26 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-009",
+      "id": "pipe-2026-12-28-008",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "title": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Pytho",
+      "url": "https://news.ycombinator.com/item?id=50828528",
+      "source": "hn",
+      "company_or_poster": "skadoodle69",
+      "published_at": "2026-12-09T20:43:57+00:00",
+      "snippet": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Python, Data & Web Engineering: Production Python, ETL/scraping, statistical & time-series/changepoint modeling, TypeScript/React/Next.js, Fastify/REST APIs, Turso/SQL, Stripe, GitHub Actions CI/CD. Built & shipped naturespen.com (15 deterministic DACH localization/compliance checkers + open-source npm CLIs & GitHub Actions) and flipeye.de (DACH resale pricing/comps intelligence platform with live eBay API & vision pipelines). - Localization, MTPE & DACH QA (DE",
+      "categories": [
+        "ai-infra",
+        "web-dev"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-28-009",
+      "contact": "",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -167,9 +167,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-010",
+      "id": "pipe-2026-12-28-010",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -184,9 +184,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-011",
+      "id": "pipe-2026-12-28-011",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -200,9 +200,9 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-012",
+      "id": "pipe-2026-12-28-012",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -216,9 +216,9 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-013",
+      "id": "pipe-2026-12-28-013",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -232,9 +232,25 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-014",
+      "id": "pipe-2026-12-28-014",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
+      "status": "new"
+    },
+    {
+      "title": "Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We h",
+      "url": "https://news.ycombinator.com/item?id=50737649",
+      "source": "hn",
+      "company_or_poster": "chiefspringy",
+      "published_at": "2026-12-02T22:48:22+00:00",
+      "snippet": "Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production is",
+      "categories": [
+        "ai-infra"
+      ],
+      "signal": "direct-ask",
+      "id": "pipe-2026-12-28-015",
+      "contact": "",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -249,25 +265,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-015",
+      "id": "pipe-2026-12-28-016",
       "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We h",
-      "url": "https://news.ycombinator.com/item?id=50737649",
-      "source": "hn",
-      "company_or_poster": "chiefspringy",
-      "published_at": "2026-12-02T22:48:22+00:00",
-      "snippet": "Springshare | AI/ML Developer | Full-time/Contract | Remote Springshare develops SaaS tools for libraries and educational institutions. We have over 7,500 institutions worldwide as customers. We're looking to add an AI/ML Developer to the tech team, to help us add AI (and related) functionality to our tools, and also to help with developing internal AI-centric tools. Requirements: * Experience building, improving models and workflow automation involving AI/ML models * Familiar with LLMs, RAG, agentic AI * Preprocess and analyze datasets * Able to troubleshoot, provide support for production is",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-21-016",
-      "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -281,25 +281,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-017",
+      "id": "pipe-2026-12-28-017",
       "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "*No longer accepting new applications* Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or ",
-      "url": "https://news.ycombinator.com/item?id=50740373",
-      "source": "hn",
-      "company_or_poster": "alexmandel81490",
-      "published_at": "2026-12-03T03:31:04+00:00",
-      "snippet": "*No longer accepting new applications* Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or TypeScript. You have 4+ years of Python or TypeScript, have shipped LLM integrations to productio",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "direct-ask",
-      "id": "pipe-2026-12-21-018",
-      "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -313,9 +297,9 @@
         "ai-infra"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-019",
+      "id": "pipe-2026-12-28-018",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -330,9 +314,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-020",
+      "id": "pipe-2026-12-28-019",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -347,25 +331,9 @@
         "web-dev"
       ],
       "signal": "direct-ask",
-      "id": "pipe-2026-12-21-021",
+      "id": "pipe-2026-12-28-020",
       "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "funding",
-      "company_or_poster": "",
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "snippet": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "funding-news",
-      "id": "pipe-2026-12-21-022",
-      "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -379,9 +347,9 @@
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-21-023",
+      "id": "pipe-2026-12-28-021",
       "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     },
     {
@@ -395,73 +363,9 @@
         "ai-infra"
       ],
       "signal": "funding-news",
-      "id": "pipe-2026-12-21-024",
+      "id": "pipe-2026-12-28-022",
       "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "source": "funding",
-      "company_or_poster": "",
-      "published_at": "2026-12-10T21:09:57+00:00",
-      "snippet": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "funding-news",
-      "id": "pipe-2026-12-21-025",
-      "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "funding",
-      "company_or_poster": "",
-      "published_at": "2026-12-10T15:20:13+00:00",
-      "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "funding-news",
-      "id": "pipe-2026-12-21-026",
-      "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "source": "funding",
-      "company_or_poster": "",
-      "published_at": "2026-12-09T19:11:23+00:00",
-      "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "funding-news",
-      "id": "pipe-2026-12-21-027",
-      "contact": "",
-      "found_date": "2026-12-21",
-      "status": "new"
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "source": "funding",
-      "company_or_poster": "",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "snippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "categories": [
-        "ai-infra"
-      ],
-      "signal": "funding-news",
-      "id": "pipe-2026-12-21-028",
-      "contact": "",
-      "found_date": "2026-12-21",
+      "found_date": "2026-12-28",
       "status": "new"
     }
   ]
